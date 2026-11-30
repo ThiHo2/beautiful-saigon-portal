@@ -1,5 +1,3 @@
-# beautiful-saigon-portal
-
 # Beautiful Saigon - Integrated Online Ordering & Mobile Pickup Portal
 
 ## Product Vision
