@@ -21,7 +21,7 @@ flowchart TD
 ## Architectural Trade-Off:
 
 |Criteria|Third-party Delivery Integration|Custom Integrated Web Portal|
-|:-|:-:|-:|
+|:-|:-:|:-:|
 |Cost|Low|Moderate|
 |Ongoing Fees|About 15%-30% per transaction commission fees|Low recurring hosting and payment processing cost|
 |Brand and Menu Control|Limited customization|Full control over custom Vietnamese drink and bakery motifications|
