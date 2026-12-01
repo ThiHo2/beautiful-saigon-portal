@@ -18,3 +18,11 @@ flowchart TD
   KDS <--> |Status Update| API
   API <--> |Order Ready Alert| Notify
 ```
+## Architectural Trade-Off:
+
+|Criteria|Third-party Delivery Integration|Custom Integrated Web Portal|
+|:-|:-:|-:|
+|Cost|Low|Moderate|
+|Ongoing Fees|About 15%-30% per transaction commission fees|Low recurring hosting and payment processing cost|
+|Brand and Menu Control|Limited customization|Full control over custom Vietnamese drink and bakery motifications|
+|Customer Data Ownership|Third-party retains customer data|Beautiful Saigon retains 100% of customer data|
