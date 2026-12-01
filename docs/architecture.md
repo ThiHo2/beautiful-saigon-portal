@@ -7,7 +7,7 @@ flowchart TD
   Client["Customer Web Portal (Mobile & Desktop Browser)"]
   KDS["In-Store Kitchen Display System (Barista Screen)"]
   API["Application Server / API Gateway"]
-  DB[("Cloud Database: Menu, Users, Order History")]
+  DB["Cloud Database: Menu, Users, Order History"]
   Pay["Third-Party Payment Gateway (PCI-DSS Tokenized)"]
   Notify["Notification Service (Push Alerts)"]
 
