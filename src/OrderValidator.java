@@ -2,7 +2,7 @@ package com.beautifulsaigon.portal;
 
 import java.util.Set;
 
-public class Ordervalidator {
+public class OrderValidator {
   private static final Set<String> VALID_SWEETNESS_LEVELS = Set.of("0%", "25%", "50%", "75%", "100%");
   private static final Set<String> VALID_ICE_LEVELS = Set.of("0%", "25%", "50%", "75%", "100%");
   private static final int MAX_ITEM_QUANTITY = 20;
