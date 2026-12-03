@@ -15,10 +15,10 @@ public class Ordervalidator {
     if (quantity < 1 || quantity > MAX_ITEM_QUANTITY) {
       throw new IllegalArgumentException("Quantity must be between 1 and " + MAX_ITEM_QUANTITY + ".");
     }
-    if (!VALID_SWEETNESS_LEVELS.contains(sweetness) {
+    if (!VALID_SWEETNESS_LEVELS.contains(sweetness)) {
       throw new IllegalArgumentException("Invalid sweetness level: " + sweetness);
     }
-    if (!VALID_ICE_LEVELS.contains(iceLevel) {
+    if (!VALID_ICE_LEVELS.contains(iceLevel)) {
       throw new IllegalArgumentException("Invalid ice level: " + iceLevel);
     }
     if (customerNote != null && customerNote.length() > MAX_NOTE_LENGTH) {
