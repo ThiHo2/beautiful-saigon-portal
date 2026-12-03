@@ -1,4 +1,4 @@
-package com.beautifulsaigon.portal
+package com.beautifulsaigon.portal;
 
 import java.util.Set;
 
