@@ -10,7 +10,7 @@
 * **Language Accessibility**: As a Vietnamese customer, I want to toggle the menu between English and Vietnamese, so I can comfortably customize my order.
 * **Quick reordering**: As a morning commuter, I want to reorder my previous drink in under 3 clicks and without waiting in line.
 * **Drink Customization**: As a customer, I want to customize my ice level, sweetness percentage, and milk alternatives, so I can get my drink that matches my preferences.
-* **Kitchen Display Accuracy**: AS a barista, I want the online orders to appear clearly on the Kitchen Display System with highlighted modifications, so I can make fewer mistakes during rush hours.
+* **Kitchen Display Accuracy**: As a barista, I want the online orders to appear clearly on the Kitchen Display System with highlighted modifications, so I can make fewer mistakes during rush hours.
 * **Sales Analytics**: As a store manager, I want monthly reports on peak ordering and top selling items, so I can optimize staff scheduling and inventory.
 
 ## Usage Scenario: Morning Rush Hour Mobile Pickup
